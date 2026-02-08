@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+  "void-core",
+  "void-cli", "void-proto", "void-net", "void-server",
+]
+
